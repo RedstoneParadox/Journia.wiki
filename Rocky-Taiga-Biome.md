@@ -5,7 +5,10 @@ The Rocky Taiga biome is a variant of the regular Taiga biome that features patc
 
 ## Generation
 
-By default, the Rocky Taiga biome has a weight of 1.0. At the moment, it only consists of `journia:rocky_taiga` and does not have any sub/border biomes. It also has the same climate and temperature as vanilla taiga biomes and is a valid spawn biome.
+By default, the Rocky Taiga biome generates in cold climates has a weight of 1.0. Currently it consists of two parts:
+
+* Rocky Taiga (`journia:rocky_taiga`): The main biome.
+* Stone Shore (`minecraft:stone_shore`): Stone shore biome from vanilla.
 
 ## Trivia
 
